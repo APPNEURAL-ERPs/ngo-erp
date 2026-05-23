@@ -1,3 +1,3 @@
-# Intellistra-NGO
+# ngo-erp
 
-N G O ERP — powered by APPNEURAL
+Ngo ERP — powered by APPNEURAL
